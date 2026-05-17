@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">NammaPlatform</string>
+    <string name="select_station">Select Station:</string>
+    <string name="live_station_label">Live Station: %1$s</string>
+    <string name="next_train_label">Next train: %1$s</string>
+    <string name="coach_sequence_label">Coach Sequence (Scroll Left/Right):</string>
+    <string name="help_button_text">Help Me (Speak in Kannada)</string>
+    <string name="audio_loading">Audio engine is still loading, please wait.</string>
+    <string name="error_loading_data">Error loading station data: %1$s</string>
+    <string name="kannada_not_supported">Kannada TTS not supported, using English fallback</string>
+    <string name="tts_init_failed">TTS Initialization failed</string>
+</resources>

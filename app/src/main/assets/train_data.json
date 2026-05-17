@@ -1,0 +1,257 @@
+{
+  "coach_translations": {
+    "Engine": "ಎಂಜಿನ್", "General": "ಸಾಮಾನ್ಯ", "Ladies": "ಮಹಿಳೆಯರು",
+    "S1": "ಎಸ್ 1", "S2": "ಎಸ್ 2", "S3": "ಎಸ್ 3", "S4": "ಎಸ್ 4", "S5": "ಎಸ್ 5", "S6": "ಎಸ್ 6",
+    "A1": "ಎ 1", "A2": "ಎ 2", "B1": "ಬಿ 1", "B2": "ಬಿ 2", "C1": "ಸಿ 1", "C2": "ಸಿ 2", "C3": "ಸಿ 3"
+  },
+  "stations": [
+    {
+      "station_name": "KSR Bengaluru (SBC)",
+      "trains": [
+        {
+          "train_number": "12613",
+          "route": "Mysuru (MYS) ➔ KSR Bengaluru (SBC)",
+          "train_name": "Mysuru Wodeyar Express",
+          "time": "18:15",
+          "platform": "4",
+          "kannada_tts": "ರೈಲು ಸಂಖ್ಯೆ 1 2 6 1 3, ಮೈಸೂರಿನಿಂದ ಬೆಂಗಳೂರಿಗೆ ಬರುವ ಮೈಸೂರು ಒಡೆಯರ್ ಎಕ್ಸ್‌ಪ್ರೆಸ್, ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ ನಾಲ್ಕಕ್ಕೆ ಬರುತ್ತಿದೆ. ಸಾಮಾನ್ಯ ಬೋಗಿಗಳು ರೈಲಿನ ಎರಡು ಬದಿಗಳಲ್ಲಿವೆ.",
+          "coaches": ["Engine", "General", "General", "Ladies", "C1", "C2", "General", "General"]
+        },
+        {
+          "train_number": "12028",
+          "route": "KSR Bengaluru (SBC) ➔ Chennai Central (MAS)",
+          "train_name": "Chennai Shatabdi",
+          "time": "18:40",
+          "platform": "1",
+          "kannada_tts": "ರೈಲು ಸಂಖ್ಯೆ 1 2 0 2 8, ಬೆಂಗಳೂರಿನಿಂದ ಚೆನ್ನೈಗೆ ಹೋಗುವ ಚೆನ್ನೈ ಶತಾಬ್ದಿ ಎಕ್ಸ್‌ಪ್ರೆಸ್, ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ ಒಂದಕ್ಕೆ ಬರುತ್ತಿದೆ. ಇದರಲ್ಲಿ ಸಾಮಾನ್ಯ ಬೋಗಿ ಇಲ್ಲ, ದಯವಿಟ್ಟು ಕಾಯ್ದಿರಿಸಿದ ಬೋಗಿ ಹತ್ತಿ.",
+          "coaches": ["Engine", "C1", "C2", "C3", "C4", "C5"]
+        },
+        {
+          "train_number": "16589",
+          "route": "KSR Bengaluru (SBC) ➔ Miraj Jn (MRJ)",
+          "train_name": "Rani Chennamma Exp",
+          "time": "19:15",
+          "platform": "8",
+          "kannada_tts": "ರೈಲು ಸಂಖ್ಯೆ 1 6 5 8 9, ಬೆಂಗಳೂರಿನಿಂದ ಮೀರಜ್‌ಗೆ ಹೋಗುವ ರಾಣಿ ಚೆನ್ನಮ್ಮ ಎಕ್ಸ್‌ಪ್ರೆಸ್, ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ ಎಂಟಕ್ಕೆ ಬರುತ್ತಿದೆ. ಸಾಮಾನ್ಯ ಬೋಗಿಗಳು ರೈಲಿನ ಕೊನೆಯಲ್ಲಿವೆ.",
+          "coaches": ["Engine", "A1", "B1", "S1", "S2", "S3", "Ladies", "General", "General"]
+        }
+      ]
+    },
+    {
+      "station_name": "Hubballi Junction (UBL)",
+      "trains": [
+        {
+          "train_number": "12725",
+          "route": "KSR Bengaluru (SBC) ➔ Dharwad (DWR)",
+          "train_name": "Siddhaganga Express",
+          "time": "18:30",
+          "platform": "2",
+          "kannada_tts": "ರೈಲು ಸಂಖ್ಯೆ 1 2 7 2 5, ಬೆಂಗಳೂರಿನಿಂದ ಧಾರವಾಡಕ್ಕೆ ಹೋಗುವ ಸಿದ್ಧಗಂಗಾ ಎಕ್ಸ್‌ಪ್ರೆಸ್, ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ ಎರಡಕ್ಕೆ ಬರುತ್ತಿದೆ. ಸಾಮಾನ್ಯ ಬೋಗಿಗಳು ಎಂಜಿನ್‌ನ ಹಿಂದೆಯೇ ಇವೆ.",
+          "coaches": ["Engine", "General", "General", "Ladies", "S1", "S2", "S3", "S4", "B1"]
+        },
+        {
+          "train_number": "20661",
+          "route": "KSR Bengaluru (SBC) ➔ Dharwad (DWR)",
+          "train_name": "Vande Bharat Express",
+          "time": "19:15",
+          "platform": "1",
+          "kannada_tts": "ರೈಲು ಸಂಖ್ಯೆ 2 0 6 6 1, ಬೆಂಗಳೂರಿನಿಂದ ಧಾರವಾಡಕ್ಕೆ ಹೋಗುವ ವಂದೇ ಭಾರತ್ ಎಕ್ಸ್‌ಪ್ರೆಸ್, ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ ಒಂದಕ್ಕೆ ಬರುತ್ತಿದೆ. ಇದರಲ್ಲಿ ಕೇವಲ ಚೇರ್ ಕಾರ್ ಬೋಗಿಗಳಿವೆ.",
+          "coaches": ["Engine", "C1", "C2", "C3", "C4"]
+        },
+        {
+          "train_number": "17226",
+          "route": "Hubballi (UBL) ➔ Vijayawada (BZA)",
+          "train_name": "Amaravati Express",
+          "time": "20:00",
+          "platform": "4",
+          "kannada_tts": "ರೈಲು ಸಂಖ್ಯೆ 1 7 2 2 6, ಹುಬ್ಬಳ್ಳಿಯಿಂದ ವಿಜಯವಾಡಕ್ಕೆ ಹೋಗುವ ಅಮರಾವತಿ ಎಕ್ಸ್‌ಪ್ರೆಸ್, ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ ನಾಲ್ಕಕ್ಕೆ ಬರುತ್ತಿದೆ. ಸಾಮಾನ್ಯ ಬೋಗಿಗಳು ರೈಲಿನ ಎರಡು ಬದಿಗಳಲ್ಲಿವೆ.",
+          "coaches": ["Engine", "General", "S1", "S2", "S3", "B1", "B2", "General"]
+        }
+      ]
+    },
+    {
+      "station_name": "Belagavi (BGM)",
+      "trains": [
+        {
+          "train_number": "16589",
+          "route": "KSR Bengaluru (SBC) ➔ Miraj Jn (MRJ)",
+          "train_name": "Rani Chennamma Exp",
+          "time": "06:30",
+          "platform": "1",
+          "kannada_tts": "ರೈಲು ಸಂಖ್ಯೆ 1 6 5 8 9, ಬೆಂಗಳೂರಿನಿಂದ ಮೀರಜ್‌ಗೆ ಹೋಗುವ ರಾಣಿ ಚೆನ್ನಮ್ಮ ಎಕ್ಸ್‌ಪ್ರೆಸ್, ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ ಒಂದಕ್ಕೆ ಬರುತ್ತಿದೆ. ಸಾಮಾನ್ಯ ಬೋಗಿಗಳು ರೈಲಿನ ಕೊನೆಯಲ್ಲಿವೆ.",
+          "coaches": ["Engine", "A1", "B1", "S1", "S2", "S3", "Ladies", "General", "General"]
+        },
+        {
+          "train_number": "17415",
+          "route": "Tirupati (TPTY) ➔ C. Shahumaharaj (KOP)",
+          "train_name": "Haripriya Express",
+          "time": "08:15",
+          "platform": "3",
+          "kannada_tts": "ರೈಲು ಸಂಖ್ಯೆ 1 7 4 1 5, ತಿರುಪತಿಯಿಂದ ಕೊಲ್ಹಾಪುರಕ್ಕೆ ಹೋಗುವ ಹರಿಪ್ರಿಯಾ ಎಕ್ಸ್‌ಪ್ರೆಸ್, ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ ಮೂರಕ್ಕೆ ಬರುತ್ತಿದೆ. ಸಾಮಾನ್ಯ ಬೋಗಿಗಳು ಎಂಜಿನ್‌ನ ಹಿಂದೆಯೇ ಇವೆ.",
+          "coaches": ["Engine", "General", "General", "S1", "S2", "S3", "A1"]
+        }
+      ]
+    },
+    {
+      "station_name": "Dharwad (DWR)",
+      "trains": [
+        {
+          "train_number": "20661",
+          "route": "KSR Bengaluru (SBC) ➔ Dharwad (DWR)",
+          "train_name": "Vande Bharat Express",
+          "time": "12:15",
+          "platform": "1",
+          "kannada_tts": "ರೈಲು ಸಂಖ್ಯೆ 2 0 6 6 1, ಬೆಂಗಳೂರಿನಿಂದ ಧಾರವಾಡಕ್ಕೆ ಬರುವ ವಂದೇ ಭಾರತ್ ಎಕ್ಸ್‌ಪ್ರೆಸ್, ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ ಒಂದಕ್ಕೆ ಬರುತ್ತಿದೆ. ಇದು ಸಂಪೂರ್ಣ ಹವಾನಿಯಂತ್ರಿತ ರೈಲು.",
+          "coaches": ["Engine", "C1", "C2", "C3", "C4"]
+        },
+        {
+          "train_number": "12725",
+          "route": "KSR Bengaluru (SBC) ➔ Dharwad (DWR)",
+          "train_name": "Hubballi Intercity",
+          "time": "13:40",
+          "platform": "2",
+          "kannada_tts": "ರೈಲು ಸಂಖ್ಯೆ 1 2 7 2 5, ಬೆಂಗಳೂರಿನಿಂದ ಧಾರವಾಡಕ್ಕೆ ಬರುವ ಹುಬ್ಬಳ್ಳಿ ಇಂಟರ್‌ಸಿಟಿ ಎಕ್ಸ್‌ಪ್ರೆಸ್, ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ ಎರಡಕ್ಕೆ ಬರುತ್ತಿದೆ. ಸಾಮಾನ್ಯ ಬೋಗಿಗಳು ರೈಲಿನ ಎರಡು ಬದಿಗಳಲ್ಲಿವೆ.",
+          "coaches": ["Engine", "General", "General", "Ladies", "C1", "C2", "General"]
+        }
+      ]
+    },
+    {
+      "station_name": "Mysuru Junction (MYS)",
+      "trains": [
+        {
+          "train_number": "16215",
+          "route": "Mysuru (MYS) ➔ KSR Bengaluru (SBC)",
+          "train_name": "Chamundi Express",
+          "time": "06:45",
+          "platform": "1",
+          "kannada_tts": "ರೈಲು ಸಂಖ್ಯೆ 1 6 2 1 5, ಮೈಸೂರಿನಿಂದ ಬೆಂಗಳೂರಿಗೆ ಹೋಗುವ ಚಾಮುಂಡಿ ಎಕ್ಸ್‌ಪ್ರೆಸ್, ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ ಒಂದಕ್ಕೆ ಬರುತ್ತಿದೆ. ಸಾಮಾನ್ಯ ಬೋಗಿಗಳು ರೈಲಿನ ಎರಡು ಬದಿಗಳಲ್ಲಿವೆ.",
+          "coaches": ["Engine", "General", "General", "Ladies", "C1", "C2", "General", "General"]
+        },
+        {
+          "train_number": "16022",
+          "route": "Mysuru (MYS) ➔ Chennai Central (MAS)",
+          "train_name": "Kaveri Express",
+          "time": "21:00",
+          "platform": "4",
+          "kannada_tts": "ರೈಲು ಸಂಖ್ಯೆ 1 6 0 2 2, ಮೈಸೂರಿನಿಂದ ಚೆನ್ನೈಗೆ ಹೋಗುವ ಕಾವೇರಿ ಎಕ್ಸ್‌ಪ್ರೆಸ್, ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ ನಾಲ್ಕಕ್ಕೆ ಬರುತ್ತಿದೆ. ಸಾಮಾನ್ಯ ಬೋಗಿಗಳು ಎಂಜಿನ್‌ನ ಹಿಂದೆಯೇ ಇವೆ.",
+          "coaches": ["Engine", "General", "General", "S1", "S2", "S3", "S4", "A1"]
+        }
+      ]
+    },
+    {
+      "station_name": "Mangaluru Central (MAQ)",
+      "trains": [
+        {
+          "train_number": "12619",
+          "route": "Mumbai LTT (LTT) ➔ Mangaluru (MAQ)",
+          "train_name": "Matsyagandha Express",
+          "time": "14:20",
+          "platform": "1",
+          "kannada_tts": "ರೈಲು ಸಂಖ್ಯೆ 1 2 6 1 9, ಮುಂಬೈನಿಂದ ಮಂಗಳೂರಿಗೆ ಬರುವ ಮತ್ಸ್ಯಗಂಧ ಎಕ್ಸ್‌ಪ್ರೆಸ್, ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ ಒಂದಕ್ಕೆ ಬರುತ್ತಿದೆ. ಸಾಮಾನ್ಯ ಬೋಗಿಗಳು ಎಂಜಿನ್‌ನ ಹಿಂದೆಯೇ ಇವೆ.",
+          "coaches": ["Engine", "General", "General", "Ladies", "S1", "S2", "S3", "B1"]
+        },
+        {
+          "train_number": "16596",
+          "route": "Karwar (KAWR) ➔ KSR Bengaluru (SBC)",
+          "train_name": "Panchaganga Express",
+          "time": "20:15",
+          "platform": "2",
+          "kannada_tts": "ರೈಲು ಸಂಖ್ಯೆ 1 6 5 9 6, ಕಾರವಾರದಿಂದ ಬೆಂಗಳೂರಿಗೆ ಹೋಗುವ ಪಂಚಗಂಗಾ ಎಕ್ಸ್‌ಪ್ರೆಸ್, ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ ಎರಡಕ್ಕೆ ಬರುತ್ತಿದೆ. ಸಾಮಾನ್ಯ ಬೋಗಿಗಳು ರೈಲಿನ ಕೊನೆಯಲ್ಲಿವೆ.",
+          "coaches": ["Engine", "A1", "A2", "B1", "S1", "S2", "S3", "General", "General"]
+        }
+      ]
+    },
+    {
+      "station_name": "Hosapete Junction (HPT)",
+      "trains": [
+        {
+          "train_number": "16591",
+          "route": "Hubballi (UBL) ➔ Mysuru (MYS)",
+          "train_name": "Hampi Express",
+          "time": "21:30",
+          "platform": "1",
+          "kannada_tts": "ರೈಲು ಸಂಖ್ಯೆ 1 6 5 9 1, ಹುಬ್ಬಳ್ಳಿಯಿಂದ ಮೈಸೂರಿಗೆ ಹೋಗುವ ಹಂಪಿ ಎಕ್ಸ್‌ಪ್ರೆಸ್, ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ ಒಂದಕ್ಕೆ ಬರುತ್ತಿದೆ. ಸಾಮಾನ್ಯ ಬೋಗಿಗಳು ಎಂಜಿನ್‌ನ ಹಿಂದೆಯೇ ಇವೆ.",
+          "coaches": ["Engine", "General", "General", "S1", "S2", "S3", "S4", "A1"]
+        },
+        {
+          "train_number": "56927",
+          "route": "Hubballi (UBL) ➔ Koppal (KPN)",
+          "train_name": "Koppal Passenger",
+          "time": "22:45",
+          "platform": "3",
+          "kannada_tts": "ರೈಲು ಸಂಖ್ಯೆ 5 6 9 2 7, ಹುಬ್ಬಳ್ಳಿಯಿಂದ ಕೊಪ್ಪಳಕ್ಕೆ ಹೋಗುವ ಕೊಪ್ಪಳ ಪ್ಯಾಸೆಂಜರ್ ರೈಲು, ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ ಮೂರಕ್ಕೆ ಬರುತ್ತಿದೆ. ಇದು ಸಂಪೂರ್ಣ ಸಾಮಾನ್ಯ ರೈಲು.",
+          "coaches": ["Engine", "General", "General", "General", "General", "Ladies", "General"]
+        }
+      ]
+    },
+    {
+      "station_name": "Shivamogga Town (SMET)",
+      "trains": [
+        {
+          "train_number": "12090",
+          "route": "Shivamogga (SMET) ➔ Yesvantpur (YPR)",
+          "train_name": "Jan Shatabdi Express",
+          "time": "05:15",
+          "platform": "1",
+          "kannada_tts": "ರೈಲು ಸಂಖ್ಯೆ 1 2 0 9 0, ಶಿವಮೊಗ್ಗದಿಂದ ಯಶವಂತಪುರಕ್ಕೆ ಹೋಗುವ ಜನ ಶತಾಬ್ದಿ ಎಕ್ಸ್‌ಪ್ರೆಸ್, ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ ಒಂದಕ್ಕೆ ಬರುತ್ತಿದೆ. ಸಾಮಾನ್ಯ ಬೋಗಿಗಳು ರೈಲಿನ ಕೊನೆಯಲ್ಲಿವೆ.",
+          "coaches": ["Engine", "C1", "C2", "C3", "General", "General"]
+        },
+        {
+          "train_number": "20652",
+          "route": "Talguppa (TLGP) ➔ KSR Bengaluru (SBC)",
+          "train_name": "Talguppa Intercity",
+          "time": "15:30",
+          "platform": "2",
+          "kannada_tts": "ರೈಲು ಸಂಖ್ಯೆ 2 0 6 5 2, ತಾಳಗುಪ್ಪದಿಂದ ಬೆಂಗಳೂರಿಗೆ ಹೋಗುವ ತಾಳಗುಪ್ಪ ಇಂಟರ್‌ಸಿಟಿ, ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ ಎರಡಕ್ಕೆ ಬರುತ್ತಿದೆ. ಸಾಮಾನ್ಯ ಬೋಗಿಗಳು ರೈಲಿನ ಎರಡು ಬದಿಗಳಲ್ಲಿವೆ.",
+          "coaches": ["Engine", "General", "C1", "C2", "Ladies", "General"]
+        }
+      ]
+    },
+    {
+      "station_name": "Hassan Junction (HAS)",
+      "trains": [
+        {
+          "train_number": "16576",
+          "route": "Mangaluru (MAQ) ➔ Yesvantpur (YPR)",
+          "train_name": "Gomateshwara Express",
+          "time": "11:00",
+          "platform": "2",
+          "kannada_tts": "ರೈಲು ಸಂಖ್ಯೆ 1 6 5 7 6, ಮಂಗಳೂರಿನಿಂದ ಯಶವಂತಪುರಕ್ಕೆ ಹೋಗುವ ಗೊಮ್ಮಟೇಶ್ವರ ಎಕ್ಸ್‌ಪ್ರೆಸ್, ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ ಎರಡಕ್ಕೆ ಬರುತ್ತಿದೆ. ಸಾಮಾನ್ಯ ಬೋಗಿಗಳು ಎಂಜಿನ್‌ನ ಹಿಂದೆಯೇ ಇವೆ.",
+          "coaches": ["Engine", "General", "General", "S1", "S2", "S3", "C1"]
+        },
+        {
+          "train_number": "16516",
+          "route": "Karwar (KAWR) ➔ Yesvantpur (YPR)",
+          "train_name": "Karwar Express",
+          "time": "16:45",
+          "platform": "1",
+          "kannada_tts": "ರೈಲು ಸಂಖ್ಯೆ 1 6 5 1 6, ಕಾರವಾರದಿಂದ ಯಶವಂತಪುರಕ್ಕೆ ಹೋಗುವ ಕಾರವಾರ ಎಕ್ಸ್‌ಪ್ರೆಸ್, ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ ಒಂದಕ್ಕೆ ಬರುತ್ತಿದೆ. ಸಾಮಾನ್ಯ ಬೋಗಿಗಳು ರೈಲಿನ ಕೊನೆಯಲ್ಲಿವೆ.",
+          "coaches": ["Engine", "A1", "S1", "S2", "S3", "Ladies", "General", "General"]
+        }
+      ]
+    },
+    {
+      "station_name": "Vijayapura (BJP)",
+      "trains": [
+        {
+          "train_number": "16536",
+          "route": "Solapur (SUR) ➔ Mysuru (MYS)",
+          "train_name": "Golgumbaz Express",
+          "time": "18:20",
+          "platform": "1",
+          "kannada_tts": "ರೈಲು ಸಂಖ್ಯೆ 1 6 5 3 6, ಸೊಲ್ಲಾಪುರದಿಂದ ಮೈಸೂರಿಗೆ ಹೋಗುವ ಗೋಲಗುಂಬಜ್ ಎಕ್ಸ್‌ಪ್ರೆಸ್, ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ ಒಂದಕ್ಕೆ ಬರುತ್ತಿದೆ. ಸಾಮಾನ್ಯ ಬೋಗಿಗಳು ರೈಲಿನ ಎರಡು ಬದಿಗಳಲ್ಲಿವೆ.",
+          "coaches": ["Engine", "General", "General", "S1", "S2", "S3", "S4", "B1", "General"]
+        },
+        {
+          "train_number": "17308",
+          "route": "Bagalkot (BGK) ➔ Mysuru (MYS)",
+          "train_name": "Basava Express",
+          "time": "19:45",
+          "platform": "3",
+          "kannada_tts": "ರೈಲು ಸಂಖ್ಯೆ 1 7 3 0 8, ಬಾಗಲಕೋಟೆಯಿಂದ ಮೈಸೂರಿಗೆ ಹೋಗುವ ಬಸವ ಎಕ್ಸ್‌ಪ್ರೆಸ್, ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ ಮೂರಕ್ಕೆ ಬರುತ್ತಿದೆ. ಸಾಮಾನ್ಯ ಬೋಗಿಗಳು ಎಂಜಿನ್‌ನ ಹಿಂದೆಯೇ ಇವೆ.",
+          "coaches": ["Engine", "General", "General", "S1", "S2", "S3", "Ladies", "A1", "A2"]
+        }
+      ]
+    }
+  ]
+}
