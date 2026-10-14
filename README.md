@@ -1,8 +1,8 @@
-# Namma Platform 🚍
+# Namma Platform 
 
 A smart Android-based public transport assistance application designed to help users navigate city transportation efficiently. The app provides transport-related information, route assistance, and an easy-to-use mobile interface for daily commuters.
 
-## 📌 Project Overview
+## Project Overview
 
 Namma Platform is an Android application developed to simplify public transportation usage for users by providing route guidance, transport details, and commuter-friendly features in a single platform.
 
@@ -10,7 +10,7 @@ This project was developed as part of an internship project for learning Android
 
 ---
 
-## ✨ Features
+## Features
 
 - User-friendly Android interface
 - Public transport route information
@@ -22,7 +22,7 @@ This project was developed as part of an internship project for learning Android
 
 ---
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 - **Programming Language:** Java
 - **IDE:** Android Studio
@@ -33,7 +33,7 @@ This project was developed as part of an internship project for learning Android
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 ```bash
 Namma_Platform/
